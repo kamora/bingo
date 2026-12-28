@@ -1,0 +1,2 @@
+# Text files are stored and checked out with LF line endings, whatever the platform or the editor.
+* text=auto eol=lf

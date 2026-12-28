@@ -1,0 +1,12 @@
+[package]
+name = "bingo"
+version = "0.1.0"
+edition = "2024"
+description = "ORB keypoints and descriptor matching for grey pictures, a dependency-free port of kornia-rs"
+license = "Apache-2.0"
+repository = "https://github.com/kamora/bingo"
+publish = false
+
+[dev-dependencies]
+kornia-image = "0.2.1"
+kornia-imgproc = "0.2.1"

@@ -1,0 +1,17 @@
+bingo
+Copyright 2026 the bingo authors.
+
+This package is a Rust port of the ORB keypoint detector and descriptor
+matcher of kornia-rs v0.2.1 (https://github.com/kornia/kornia-rs, commit
+3b9b9490069f14cf97b9bbac37f120cda157bbee, crate kornia-imgproc), by
+kornia.org, licensed under the Apache License 2.0. The BRIEF point pattern
+it carries is the one of Rublee et al. 2011 (bit_pattern_31_), as kornia-rs
+keeps it.
+
+It was modified from kornia-rs: cut down to the u8 ORB path and its matcher,
+written in plain Rust without NEON, AVX2, rayon or any other dependency, with
+the same integer arithmetic, so that it gives the same results; the Harris
+response, which that path never returns, timing traces and unused settings
+were left out; a picture with a side under 2 pixels gives no keypoints
+instead of an error. Each source file names the kornia-rs code it comes
+from and how it was changed.
