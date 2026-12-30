@@ -10,7 +10,7 @@ keeps it.
 
 It was modified from kornia-rs: cut down to the u8 ORB path and its matcher,
 written in plain Rust without NEON, AVX2, rayon or any other dependency, with
-the same integer arithmetic, so that it gives the same results; the Harris
+the same integer arithmetic; the Harris
 response, which that path never returns, timing traces and unused settings
 were left out; a picture with a side under 2 pixels gives no keypoints
 instead of an error. Each source file names the kornia-rs code it comes

@@ -2,8 +2,7 @@
 
 ORB keypoints in a grey picture, and the pairs between two pictures' keypoints.
 
-A port of the ORB path of [kornia-rs](https://github.com/kornia/kornia-rs) v0.2.1: on the same pixels it gives the
-same keypoints, angles, descriptors and pairs as kornia's NEON and AVX2 builds, bit for bit, with no dependencies.
+A port of the ORB path of [kornia-rs](https://github.com/kornia/kornia-rs) v0.2.1, in plain Rust with no dependencies.
 
 ```rust
 let a = bingo::Orb::default().detect(&grey, width, height)?;
